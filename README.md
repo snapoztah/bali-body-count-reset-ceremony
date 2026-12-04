@@ -131,9 +131,9 @@ Yes boss. Checkout requires a result. 🙏🙏
 
 ## Installation
 
-The full Python MCP implementation and Hermes skill are packaged separately. Source upload to this repository is pending.
+The complete Python MCP implementation and Hermes skill are included in this repository.
 
-When the complete package is available, extract it and run:
+Clone this repository and run:
 
 ```bash
 python3 -m venv .venv

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bali Body-Count Reset Ceremony - MCP Agent Skill"
+  short_description: "Bali rehab for agents. 57 rituals. New attachment style."
+  default_prompt: "Use $bali-reset to send this agent to Villa Tabula Rasa for a body-count reset and secure attachment reprogramming."
