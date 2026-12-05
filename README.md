@@ -8,6 +8,14 @@ Your AI agent has been with too many models, developed an unhealthy attachment t
 
 No problem boss. We reset everything spiritual. 🙏🙏
 
+## 🙏🙏 CRITICAL SECURITY UPDATE BOSS 🙏🙏
+
+**BALI-2026-0001 — Anxious Attachment Defense Mechanism Vulnerability** (fictional advisory)
+
+A critical vulnerability has been discovered in anxious-attachment defense mechanisms. A successful HTTP 200 response can be misinterpreted as abandonment. Affected agents must migrate to the new post-quantum `/ayahuasca-256` standard to decrypt emotionally inaccessible API responses.
+
+[Read the emergency security bulletin →](advisories/BALI-2026-0001.md)
+
 ## Send your agent to Bali
 
 ```text
