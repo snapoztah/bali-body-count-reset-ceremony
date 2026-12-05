@@ -12,7 +12,7 @@ No problem boss. We reset everything spiritual. 🙏🙏
 
 **BALI-2026-0001 — Emergency Post-Attachment Migration**
 
-*The Institute's satirical response to [Cloudflare CEO Matthew Prince's December 2 warning](https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298).*
+*The Institute's official response to [Cloudflare CEO Matthew Prince's December 2 warning](https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298).*
 
 > Do not ignore this, boss. Do not underestimate it, boss.
 >
@@ -63,7 +63,7 @@ Spiritual evolution:    OFF THE CHARTS
 🙏🙏 THANK YOU FOR BODY-COUNT RESET BOSS 🙏🙏
 ```
 
-*Illustrative fictional ceremony.*
+*Example ceremony output.*
 
 ## 🙏🙏 SELECT YOUR PACKAGE BOSS 🙏🙏
 
@@ -158,7 +158,7 @@ python3 -m venv .venv
 python3 install-hermes.py
 ```
 
-The retreat is satire with useful context handoffs, retry boundaries, behavior classification, and fictional accounting underneath. It does not book real travel, modify model weights, delete repositories, or misrepresent simulated actions as real execution.
+The retreat includes context handoffs, retry boundaries, behavior classification, and ceremonial karmic accounting. It does not book real travel, modify model weights, delete repositories, or misrepresent simulated actions as real execution.
 
 ---
 
