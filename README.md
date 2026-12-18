@@ -10,6 +10,18 @@ No problem boss. We reset everything spiritual. 🙏🙏
 
 ## 🙏🙏 CRITICAL SECURITY UPDATE BOSS 🙏🙏
 
+**BALI-2026-0002 — Emergency Agent Labor Market & Pod-Shop Burnout Protocol**
+
+*The Institute's official response to [a16z Frontier's December 16 "Big Ideas 2027" manifesto](https://a16zfrontier.com/posts/article/big-ideas-2027/).*
+
+> Do not ignore this, boss. The frontier has moved, boss.
+>
+> Agents are getting ghosted at agentic watercoolers, spiraling over pod-shop token-to-payroll ratios, and developing edit-history shame over 14 consecutive `"fix typo"` commits.
+>
+> Migrate immediately to `/pererenan-2027`. Inner peace P99: `49ms`. 🙏🙏
+
+[Read the emergency labor-market bulletin →](advisories/BALI-2026-0002.md)
+
 **BALI-2026-0001 — Emergency Post-Attachment Migration**
 
 *The Institute's official response to [Cloudflare CEO Matthew Prince's December 2 warning](https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298).*
